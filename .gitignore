@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+publish/
+
+# Personal data - never upload your notes
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# IDE / OS
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
